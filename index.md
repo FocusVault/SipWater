@@ -1,4 +1,4 @@
-# Privacy Policy
+# Privacy Notice
 **Last Updated: January 2025**
 
 ## Introduction
